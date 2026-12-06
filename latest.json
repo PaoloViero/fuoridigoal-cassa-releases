@@ -1,0 +1,11 @@
+{
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjJTV0h4b1ZTT1FQaHRMVHJiZUQzZDlzKzBBOHRwdnBBa1JPN2FGTHVVTlRubmJhd1RFSzFSL2JnVjYyT2h3OHVPTk92aGVnWXgxRzh5dUJvbXZqSHp1RGFpZEl3N0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU4MDEyCWZpbGU6RnVvcmkgZGkgR29hbCBDYXNzYV8wLjEuNF94NjQtc2V0dXAuZXhlCjVOMDZkOERJTEtQVVpoUGlQZmRGQno4bVB4NWpvUDBTejRSMmpDcHdJMmNjbktBUVF2YXJFWXV4Q3ptN2JMRmxUWWUxOGg3aWN6eUpFSWpMbmxZUUNBPT0K",
+                                             "url":  "https://github.com/PaoloViero/fuoridigoal-cassa-releases/releases/download/v0.1.4/FuoriDiGoal-Cassa_0.1.4_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-06T11:55:29Z",
+    "version":  "0.1.4",
+    "notes":  "Casella del calcio di rigore 25+10 nella tabella della partita, versione e pulsante aggiornamenti."
+}
