@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjJTV0h4b1ZTT1IwcjVsWTdQelN3ZWhSOWt0OXhJenk2TTRaVFM0bmdxU1NsbURVc3JxZ2tYT2JyUFdkNXRhSmJIN1RpbFQ1Qmx3c2FqcGNQd2tOV1hNVXUzdnUwbndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc3MzQ1CWZpbGU6RnVvcmkgZGkgR29hbCBDYXNzYV8wLjEuN194NjQtc2V0dXAuZXhlCmFwVTJlSlJxbXltaUVYUFRTaHBJT2ZCYU9ycm5Nc2pQYXVOWHI0bFZ2RTF4T2NWc1p6a3BHYmk0ZGRVTUp2WWgrVE9lNnA5NUlwenI0TnZhbGgrSkJ3PT0K",
-                                             "url":  "https://github.com/PaoloViero/fuoridigoal-cassa-releases/releases/download/v0.1.7/FuoriDiGoal-Cassa_0.1.7_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUjJTV0h4b1ZTT1FhSXpCZ0diTGdYbEt0bFZaV3h0S2lJNjVxS1V2WHp3ZDhVblVNTnJ2NDllQWZvK3NRM1ZwdXk2eEJqMjZtWmlTT2twaGxLSFF0QzdwMVBNSTlaWUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMzNjY1CWZpbGU6RnVvcmkgZGkgR29hbCBDYXNzYV8wLjEuOF94NjQtc2V0dXAuZXhlCmhSU2FvZVQyek1sdkp0MEplb0JmcE5sRm5aWEhPT1hJSGhZY245SldEcUxjQkhRSUJabUZaR1hCS1hjWEcwdGNMOHlHNU5SeENaSmltNm5xTTMrckFBPT0K",
+                                             "url":  "https://github.com/PaoloViero/fuoridigoal-cassa-releases/releases/download/v0.1.8/FuoriDiGoal-Cassa_0.1.8_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2026-12-06T17:16:00Z",
-    "version":  "0.1.7",
-    "notes":  "Pulsanti ON / OFF di tutto il sistema (con conferma) e macchine in F10."
+    "pub_date":  "2026-12-07T08:55:06Z",
+    "version":  "0.1.8",
+    "notes":  "Partite dello stesso gruppo in un box unico con numero del gruppo, pulsante GRATIS, ANNULLA PARTITA prima dei tiri."
 }
